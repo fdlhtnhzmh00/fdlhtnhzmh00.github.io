@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURATEA | Curated Fashion, Beauty &amp; Home</title>
+  <meta name="description" content="Quiet-luxury fashion, beauty, and home finds curated by CURATEA. Explore the collections and featured edits.">
+  <meta name="theme-color" content="#f2efe9">
+  <link rel="canonical" href="https://fdlhtnhzmh00.github.io/">
+  <meta name="p:domain_verify" content="409b425aef6d9ca2ee2357efd5bd8394">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CURATEA">
+  <meta property="og:title" content="CURATEA | Curated Fashion, Beauty &amp; Home">
+  <meta property="og:description" content="Quiet-luxury fashion, beauty, and home finds, curated in warm neutrals.">
+  <meta property="og:url" content="https://fdlhtnhzmh00.github.io/">
+  <meta property="og:image" content="https://fdlhtnhzmh00.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CURATEA | Curated Fashion, Beauty &amp; Home">
+  <meta name="twitter:description" content="Quiet-luxury fashion, beauty, and home finds, curated in warm neutrals.">
+  <meta name="twitter:image" content="https://fdlhtnhzmh00.github.io/assets/og-image.jpg">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f2efe9;
+      --surface: #fbf8f2;
+      --surface-muted: #e8e0d4;
+      --text: #40372f;
+      --muted: #67584c;
+      --button: #6f5b4e;
+      --button-hover: #5c4a3f;
+      --olive: #5a6136;
+      --border: rgba(64, 55, 47, 0.14);
+      --shadow: 0 18px 45px rgba(64, 55, 47, 0.10);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top, rgba(255, 255, 255, 0.72), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      font-family: "Lato", Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(100%, 520px);
+      margin: 0 auto;
+      padding: 42px 22px 34px;
+      text-align: center;
+    }
+
+    .brand { margin: 0; }
+
+    .brand img {
+      display: block;
+      width: min(300px, 82vw);
+      height: auto;
+      margin: 0 auto;
+      mix-blend-mode: multiply;
+    }
+
+    .handle {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+    }
+
+    .bio {
+      max-width: 390px;
+      margin: 18px auto 0;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.45;
+    }
+
+    .bio span {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-family: "Lato", Arial, sans-serif;
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .disclosure {
+      max-width: 420px;
+      margin: 20px auto 0;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(251, 248, 242, 0.72);
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+
+    .section-title {
+      margin: 38px 0 16px;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .collections {
+      display: grid;
+      gap: 13px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 56px;
+      padding: 15px 20px;
+      border-radius: 999px;
+      background: var(--button);
+      color: #fff;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-align: left;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(92, 74, 63, 0.18);
+      transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn:hover {
+      background: var(--button-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(92, 74, 63, 0.22);
+    }
+
+    .btn:focus-visible,
+    .social-link:focus-visible,
+    .carousel-dot:focus-visible,
+    .carousel:focus-visible {
+      outline: 3px solid var(--olive);
+      outline-offset: 3px;
+    }
+
+    .btn-arrow {
+      flex: 0 0 auto;
+      font-size: 1.05rem;
+      line-height: 1;
+    }
+
+    .audio-card {
+      margin-top: 28px;
+      padding: 18px 18px 14px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: rgba(251, 248, 242, 0.78);
+    }
+
+    .audio-card p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1rem;
+      font-style: italic;
+    }
+
+    audio {
+      width: 100%;
+      height: 38px;
+    }
+
+    .carousel {
+      margin-top: 8px;
+      border-radius: 28px;
+    }
+
+    .carousel-viewport {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      touch-action: pan-y;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.55s ease;
+      will-change: transform;
+    }
+
+    .carousel-slide {
+      flex: 0 0 100%;
+      min-width: 0;
+      padding: 18px;
+    }
+
+    .featured-card {
+      display: flex;
+      height: 100%;
+      flex-direction: column;
+    }
+
+    .featured-title {
+      margin: 2px 0 14px;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.22rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .featured-img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 20px;
+      background: var(--surface-muted);
+      object-fit: contain;
+    }
+
+    .featured-copy {
+      margin: 14px 4px 16px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .btn-featured {
+      justify-content: center;
+      margin-top: auto;
+      background: var(--text);
+      text-align: center;
+    }
+
+    .btn-featured:hover { background: #2f2822; }
+
+    .carousel-nav {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      padding-top: 10px;
+    }
+
+    .carousel-dot {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .carousel-dot span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #c9bcae;
+      transition: background-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .carousel-dot[aria-current="true"] span {
+      background: var(--text);
+      transform: scale(1.25);
+    }
+
+    .footer {
+      margin-top: 42px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-title {
+      margin: 0;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 18px 0 24px;
+    }
+
+    .social-link {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      place-items: center;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: rgba(251, 248, 242, 0.82);
+      color: var(--text);
+      text-decoration: none;
+      transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+
+    .social-link:hover {
+      background: var(--text);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .social-link svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .social-link .stroke-icon {
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.8;
+    }
+
+    .copyright {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    @media (max-width: 380px) {
+      .container { padding-inline: 16px; }
+      .carousel-slide { padding: 14px; }
+      .btn { padding-inline: 17px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <noscript>
+    <style>
+      .carousel-track { flex-direction: column; transform: none !important; }
+      .carousel-slide + .carousel-slide { border-top: 1px solid var(--border); }
+      .carousel-nav { display: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 class="brand">
+        <img src="assets/logo-wordmark.webp" width="720" height="147" alt="CURATEA" fetchpriority="high">
+      </h1>
+      <p class="handle">@curateaofficial</p>
+      <p class="bio">
+        Curated style. Warm conversations.
+        <span>Quiet-luxury fashion, beauty, and home finds in warm neutrals.</span>
+      </p>
+      <p class="disclosure">Some links are affiliate links. CURATEA may earn a commission at no extra cost to you.</p>
+    </header>
+
+    <section aria-labelledby="collections-title">
+      <h2 class="section-title" id="collections-title">Explore the Collections</h2>
+      <nav class="collections" aria-label="CURATEA collections">
+        <a class="btn" href="https://shopmy.us/curateaofficial/style-collection" target="_blank" rel="sponsored nofollow noopener noreferrer">
+          <span>Shop the Wardrobe</span><span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="btn" href="https://benable.com/Styletuary?collection-id=9b5c2d99-6177-4ded-a8ba-d20611a5a7b8" target="_blank" rel="sponsored nofollow noopener noreferrer">
+          <span>Beauty Rituals</span><span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="btn" href="https://shopmy.us/curateaofficial/home" target="_blank" rel="sponsored nofollow noopener noreferrer">
+          <span>Home &amp; Living Finds</span><span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </section>
+
+    <section class="audio-card" aria-label="CURATEA mood audio">
+      <p>A quiet moment, curated for you</p>
+      <audio controls preload="none" aria-label="Play the CURATEA mood audio">
+        <source src="mood.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <section aria-labelledby="featured-title">
+      <h2 class="section-title" id="featured-title">Featured Edits</h2>
+      <div class="carousel" id="featured-carousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Featured CURATEA edits">
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="carousel-track">
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 3: Ways to Wear Olive Green">
+              <div class="featured-card">
+                <h3 class="featured-title">Ways to Wear Olive Green</h3>
+                <img class="featured-img" src="assets/slide-fashion.webp" width="864" height="1080" alt="Four olive-green capsule wardrobe outfit ideas" loading="lazy" decoding="async">
+                <p class="featured-copy">Curated earth-tone styles for a calm, polished wardrobe.</p>
+                <a class="btn btn-featured" href="https://shopmy.us/curateaofficial/style-collection" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop the Look</a>
+              </div>
+            </article>
+
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 3: The Curator’s Vault">
+              <div class="featured-card">
+                <h3 class="featured-title">The Curator’s Vault</h3>
+                <img class="featured-img" src="assets/slide-beauty.webp" width="325" height="507" alt="A curated selection of viral lip tints, oils, and balms" loading="lazy" decoding="async">
+                <p class="featured-copy">An ultimate guide to viral lip tints, oils, and balms.</p>
+                <a class="btn btn-featured" href="https://benable.com/Styletuary/the-ultimate-guide-to-viral-tints-oils-balms" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop the Look</a>
+              </div>
+            </article>
+
+            <article class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Amazon Home and Living">
+              <div class="featured-card">
+                <h3 class="featured-title">Amazon Home &amp; Living</h3>
+                <img class="featured-img" src="assets/slide-home.webp" width="800" height="1087" alt="Warm Christmas home decor ideas with greenery, candles, and ceramic houses" loading="lazy" decoding="async">
+                <p class="featured-copy">Cozy seasonal decor ideas for a warm, quiet home.</p>
+                <a class="btn btn-featured" href="https://shopmy.us/shop/collections/2593197" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop the Look</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-nav" aria-label="Choose a featured edit">
+          <button class="carousel-dot" type="button" aria-label="Show slide 1: Ways to Wear Olive Green" aria-current="true"><span aria-hidden="true"></span></button>
+          <button class="carousel-dot" type="button" aria-label="Show slide 2: The Curator’s Vault" aria-current="false"><span aria-hidden="true"></span></button>
+          <button class="carousel-dot" type="button" aria-label="Show slide 3: Amazon Home and Living" aria-current="false"><span aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <h2 class="footer-title">Follow CURATEA</h2>
+      <div class="social-icons">
+        <a class="social-link" href="https://www.instagram.com/bycuratea/" target="_blank" rel="noopener noreferrer" aria-label="CURATEA on Instagram">
+          <svg class="stroke-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" r="0.7" fill="currentColor" stroke="none"></circle></svg>
+        </a>
+        <a class="social-link" href="https://www.facebook.com/curateaofficial/" target="_blank" rel="noopener noreferrer" aria-label="CURATEA on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"></path></svg>
+        </a>
+        <a class="social-link" href="https://www.pinterest.com/curateaofficial/" target="_blank" rel="noopener noreferrer" aria-label="CURATEA on Pinterest">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.1-4.7s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.3 0 .8-.5 2-.8 3.1-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1a4.4 4.4 0 0 0-4.6 4.4c0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3Z"></path></svg>
+        </a>
+        <a class="social-link" href="https://www.tiktok.com/@curateaofficial" target="_blank" rel="noopener noreferrer" aria-label="CURATEA on TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.7 3.4 3.9 3.7v3c-1.5 0-2.8-.5-3.9-1.3v6.4a5.9 5.9 0 1 1-5.9-5.9c.3 0 .7 0 1 .1v3.1a2.8 2.8 0 1 0 1.9 2.7V3h3Z"></path></svg>
+        </a>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> CURATEA. Curated with intention.</p>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      const carousel = document.getElementById('featured-carousel');
+      const track = document.getElementById('carousel-track');
+      const slides = Array.from(track.children);
+      const dots = Array.from(carousel.querySelectorAll('.carousel-dot'));
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const pauseReasons = new Set();
+      let currentIndex = 0;
+      let timer = null;
+      let pointerStartX = null;
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      function render() {
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        slides.forEach((slide, index) => {
+          const isCurrent = index === currentIndex;
+          slide.setAttribute('aria-hidden', String(!isCurrent));
+          if ('inert' in slide) slide.inert = !isCurrent;
+        });
+        dots.forEach((dot, index) => {
+          dot.setAttribute('aria-current', String(index === currentIndex));
+        });
+      }
+
+      function stopAutoplay() {
+        if (timer !== null) window.clearInterval(timer);
+        timer = null;
+      }
+
+      function startAutoplay() {
+        stopAutoplay();
+        if (reducedMotion.matches || pauseReasons.size > 0 || document.hidden) return;
+        timer = window.setInterval(() => goTo(currentIndex + 1), 5000);
+      }
+
+      function goTo(index) {
+        currentIndex = (index + slides.length) % slides.length;
+        render();
+      }
+
+      function setPaused(reason, paused) {
+        if (paused) pauseReasons.add(reason);
+        else pauseReasons.delete(reason);
+        startAutoplay();
+      }
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          goTo(index);
+          startAutoplay();
+        });
+      });
+
+      carousel.addEventListener('mouseenter', () => setPaused('hover', true));
+      carousel.addEventListener('mouseleave', () => setPaused('hover', false));
+      carousel.addEventListener('focusin', () => setPaused('focus', true));
+      carousel.addEventListener('focusout', (event) => {
+        if (!carousel.contains(event.relatedTarget)) setPaused('focus', false);
+      });
+
+      carousel.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          goTo(currentIndex - 1);
+          startAutoplay();
+        }
+        if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          goTo(currentIndex + 1);
+          startAutoplay();
+        }
+      });
+
+      carousel.addEventListener('pointerdown', (event) => {
+        pointerStartX = event.clientX;
+        setPaused('pointer', true);
+      });
+
+      carousel.addEventListener('pointerup', (event) => {
+        if (pointerStartX !== null) {
+          const distance = event.clientX - pointerStartX;
+          if (Math.abs(distance) >= 45) goTo(currentIndex + (distance < 0 ? 1 : -1));
+        }
+        pointerStartX = null;
+        setPaused('pointer', false);
+      });
+
+      carousel.addEventListener('pointercancel', () => {
+        pointerStartX = null;
+        setPaused('pointer', false);
+      });
+
+      document.addEventListener('visibilitychange', startAutoplay);
+      reducedMotion.addEventListener('change', startAutoplay);
+
+      render();
+      startAutoplay();
+    })();
+  </script>
+  <script defer src="https://s.skimresources.com/js/295237X1782610.skimlinks.js"></script>
+</body>
+</html>
